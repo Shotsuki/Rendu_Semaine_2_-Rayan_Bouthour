@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course orbitale | Outer Wilds</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&display=swap" rel="stylesheet">
+    <script defer src="jeu.js"></script>
+</head>
+<body class="jeu">
+    <canvas></canvas>
+    <div id="score">Score 0</div>
+    <section id="depart">
+        <h1>Course orbitale</h1>
+        <div>Évitez les astéroïdes avec <kbd>←</kbd> <kbd>→</kbd></div>
+        <strong><kbd>Espace</kbd> pour décoller</strong>
+    </section>
+    <section id="fin" hidden>
+        <h1 id="resultat"></h1>
+        <div id="scoreFinal"></div>
+        <button id="recommencer">Recommencer</button>
+        <a href="index.html">Quitter</a>
+    </section>
+</body>
+</html>
